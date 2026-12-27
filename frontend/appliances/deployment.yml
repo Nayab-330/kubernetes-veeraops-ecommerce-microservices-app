@@ -16,7 +16,7 @@ spec:
     spec:
       containers:
       - name: appliances
-        image: 211125781340.dkr.ecr.us-east-1.amazonaws.com/shopping-site-appliances:f33019789c614555a95ba257ffae50c7a0b737a0
+        image: 364218291898.dkr.ecr.us-east-1.amazonaws.com/shopping-site-appliances:1ab03750e1b7d777996db90cbdf6f68df43f7723
         ports:
         - containerPort: 80
 ---
