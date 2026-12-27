@@ -7,7 +7,7 @@ env:
   AWS_REGION: us-east-1
   TF_VERSION: "1.12.2"
   TF_WORKING_DIR: EKS-Terraform
-  BUCKET_NAME : nayabdevopsproject27122026
+  BUCKET_NAME : nayabdevopsproject28122026
 
 jobs:
 
